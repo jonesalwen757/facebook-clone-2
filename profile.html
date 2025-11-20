@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile | BuzzNet</title>
+    <style type="text/css">
+        body {
+            font-family: Tahoma;
+            background-color: #d0d8e4;
+            margin: 0;
+        }
+
+        #blue_bar {
+            height: 46px;
+            background-color: #405d9b;
+            color: #d9dfeb;
+            padding: 10px;
+        }
+
+        #blue_bar input {
+            vertical-align: middle;
+        }
+
+        #search_box {
+            width: 400px;
+            height: 20px;
+            border-radius: 5px;
+            border: none;
+            padding: 4px 30px 4px 10px;
+            font-size: 14px;
+            background-image: url(search.png);
+            background-repeat: no-repeat;
+            background-position: right 6px center;
+            background-size: 20px;
+        }
+
+        #profile_pic {
+            width: 150px;
+            border-radius: 30px;
+            border: solid 4px white;
+            margin-top: -170px;
+        }
+
+        .menu_button {
+            width: 100px;
+            display: inline-block;
+            margin: 10px 5px;
+            cursor: pointer;
+            color: #405d9b;
+            font-weight: bold;
+        }
+
+        .menu_button:hover {
+            color: red;
+        }
+
+        .friend_img {
+            width: 75px;
+            float: left;
+            margin: 8px;
+            border-radius: 8px;
+        }
+
+        #friends_bar {
+            background-color: white;
+            min-height: 400px;
+            margin-top: 20px;
+            color: #aaa;
+            padding: 8px;
+        }
+
+        #friends {
+            clear: both;
+        }
+
+        .friend {
+            margin-bottom: 10px;
+            overflow: hidden;
+            font-size: 12px;
+            font-weight: bold;
+            color: #405d9b;
+        }
+
+        .friend_name {
+            padding-left: 90px;
+            line-height: 75px;
+        }
+
+        textarea{
+           width: 100%;
+           border: none;
+           font-size: 14px;
+           height: 80px;
+        }
+
+        #post_button{
+        	float: right;
+        	background-color:#405d9b;
+        	border: none;
+        	padding: 4px;
+        	font-size: 14px;
+        	border-radius: 2px;
+        	width: 50px;
+        	color: white;
+        }
+        #post_bar{
+            margin-top: 20px;
+            background-color: white;
+            padding: 10px;
+        }
+        #post{
+            padding: 4px;
+            font-size: 13px;
+            display: flex;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top bar -->
+    <div id="blue_bar">
+        <div style="width: 800px; margin: auto; font-size: 30px;">
+            BuzzNet &nbsp;&nbsp;
+            <input type="text" id="search_box" placeholder="Search for People">
+            <img src="selfie.jpg" alt="Profile" style="width: 30px; float: right; border-radius: 50%;">
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <div style="width: 800px; margin: auto; background-color: black; min-height: 300px;">
+        <div style="background-color: white; text-align: center; color: #405d9b; padding-bottom: 20px;">
+            <img src="mountain.jpg" width="100%" style="max-height: 300px; object-fit: cover;" alt="Cover">
+            <img id="profile_pic" src="selfie.jpg" alt="Profile Picture">
+            <div style="font-size: 30px; margin-top: 10px;">Leo Anderson</div>
+            <br>
+            <div class="menu_button">Timeline</div>
+            <div class="menu_button">About</div>
+            <div class="menu_button">Friends</div>
+            <div class="menu_button">Photos</div>
+            <div class="menu_button">Settings</div>
+        </div>
+    </div>
+
+    <!-- Layout with friends bar -->
+    <div style="display: flex; width: 800px; margin: auto;">
+        <div style="min-height: 400px; flex: 1;">
+            <div id="friends_bar">
+                Friends<br>
+                <div id="friends">
+                    <div class="friend">
+                        <img class="friend_img" src="user1.jpg" alt="Friend 1">
+                        <div class="friend_name">John</div>
+                    </div>
+                    <div class="friend">
+                        <img class="friend_img" src="user2.jpg" alt="Friend 2">
+                        <div class="friend_name">Jacob</div>
+                    </div>
+                    <div class="friend">
+                        <img class="friend_img" src="user3.jpg" alt="Friend 3">
+                        <div class="friend_name">Night trainer</div>
+                    </div>
+                    <!-- Add more friends here -->
+                    <div class="friend">
+                        <img class="friend_img" src="user4.jpg" alt="Friend 3">
+                        <div class="friend_name">Killer guy</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Placeholder for main posts or content -->
+        <div style="min-height: 400px; flex: 2.5; padding: 20px; padding-right: 0px;">
+            <!-- Content goes here -->
+            <div style=" border: solid thin #aaa; padding: 10px; background-color:white ;">
+            	<textarea placeholder="What is on your mind?"></textarea>
+            	<input id="post_button" type="submit" value="Post">
+              <br>
+            </div>
+            <div id="post_bar">
+                <div id="post">
+                    <div>
+                        <img src="user2.jpg" style="width: 75px; margin-right: 15px;">
+                    </div>
+                    <div>
+                        <div style="font-weight: bold; color: #405d9b;">Jacob</div>
+                        Hire is a modern recruitment company focused on connecting job seekers with the right opportunities. Whether you're a business looking to build your team or a professional searching for your next role, Hire makes the process easy, fast, and reliable. With a growing network and smart matching tools, Hire helps talent and companies find the perfect fit.
+                        <br><br>
+                        <a href="">Like</a>  <a href=""> Comment</a>  <span style="color: #999;"> April 23 2020 </span>
+                    </div>
+                </div>
+
+                <div id="post">
+                    <div>
+                        <img src="user3.jpg" style="width: 75px; margin-right: 15px;">
+                    </div>
+                    <div>
+                        <div style="font-weight: bold; color: #405d9b;">Night trainer</div>
+                        Nexora is a tech-driven solutions company that helps businesses grow through innovation and smart digital tools. From web development to cloud services, Nexora provides customized support to startups and enterprises alike. With a focus on simplicity and performance, Nexora turns complex ideas into practical solutions.
+                        <br><br>
+                        <a href="">Like</a>  <a href=""> Comment</a>  <span style="color: #999;"> July 23 2020 </span>
+                    </div>
+                </div>
+                <div id="post">
+                    <div>
+                        <img src="user1.jpg" style="width: 75px; margin-right: 15px;">
+                    </div>
+                    <div>
+                        <div style="font-weight: bold; color: #405d9b;">John</div>
+                        FreshNest is a modern lifestyle brand focused on home essentials and decor.
+                        We bring style, comfort, and simplicity to everyday spaces.
+                        From cozy linens to sleek storage, every product is thoughtfully designed.
+                        Our mission is to make homes feel fresh, functional, and uniquely yours.
+                        With a blend of quality and affordability, FreshNest fits every lifestyle.
+                        Create your perfect space — the FreshNest way.
+                        <br><br>
+                        <a href="">Like</a>  <a href=""> Comment</a>  <span style="color: #999;"> July 23 2020 </span>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
